@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Aqiqah & Tasmiyah</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body>
+  <div class="card">
+
+    <audio id="bg-music" autoplay loop>
+      <source src="musik.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="top-decoration">
+      <img src="hiasan1.png" alt="hiasan">
+    </div>
+
+    <h3>Undangan</h3>
+    <h2 class="subjudul">Tasmiyah & Aqiqah</h2>
+
+    <div class="baby-photo">
+      <img src="baby.jpg" alt="Foto Bayi">
+    </div>
+
+    <div class="baby-name">
+      <h2>Rose Zeravieyna Alveric</h2>
+    </div>
+
+    <div class="kepada">
+      Yth.<br>
+      Bapak/Ibu/Saudara/i
+    </div>
+    <div class="nama-tamu">Nama Tamu</div>
+
+    <div class="hiasan-kiri">
+      <img src="hiasan2.png" alt="hiasan">
+    </div>
+    <div class="hiasan-kanan">
+      <img src="hiasan2.png" alt="hiasan">
+    </div>
+
+    <div class="salam-section">
+      <p class="salam-text scroll-animate">
+        Assalamu’alaikum Wr Wb<br>
+        Dengan penuh rasa syukur kehadirat Allah SWT, kami bermaksud mengundang 
+        Bapak/Ibu/Saudara/i untuk hadir dalam acara aqiqah & tasmiyah putri kami.
+      </p>
+
+      <div class="salam-photo scroll-animate">
+        <img src="baby.jpg" alt="Foto Keluarga">
+      </div>
+    </div>
+
+    <div class="baby-name scroll-animate">
+      <h2>Rose Zeravieyna Alveric</h2>
+    </div>
+
+    <div class="ortuu scroll-animate">
+      <p>
+        Putri Kedua dari<br>
+        Ayahanda Drs. Adrian Alveric, M.M.<br>
+        & Ibunda Dra. Vieyna Eveline, M.Pd.
+      <p>
+    </div>
+
+    <div class="hiasan-kirii">
+      <img src="hiasan2.png" alt="hiasan">
+    </div>
+    <div class="hiasan-kanann">
+      <img src="hiasan2.png" alt="hiasan">
+    </div>
+
+    <h2 class="judul-acara scroll-animate">Minggu</h2>
+    <p class="tanggal scroll-animate">20 Oktober 2025<br>Pukul 10.00 WITA</p>
+
+    <!-- Countdown -->
+    <div class="countdown scroll-animate">
+      <div><span id="days">00</span><small>Hari</small></div>
+      <div><span id="hours">00</span><small>Jam</small></div>
+      <div><span id="minutes">00</span><small>Menit</small></div>
+      <div><span id="seconds">00</span><small>Detik</small></div>
+    </div>
+
+    <!-- Google Maps -->
+    <div class="maps scroll-animate">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.2463329624848!2d114.58625767497188!3d-3.2890392966858744!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2de4230eafdb99a3%3A0xbf71bec5fc63c63e!2sMasjid%20Hasanuddin%20Madjedi!5e0!3m2!1sid!2sid!4v1757671725462!5m2!1sid!2sid" 
+              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- Alamat -->
+    <p class="alamat scroll-animate">
+      Jl. Brigjend H. Hasan Basri No.2, Pangeran, Kec. Banjarmasin Utara, Kota Banjarmasin
+    </p>
+
+    <!-- Button Lokasi -->
+    <div class="lokasi-btn scroll-animate">
+      <a href="https://maps.google.com/?q=-3.3186,114.5944" target="_blank">Buka di Google Maps</a>
+    </div>
+
+    <div class="hiasan-kiriii">
+      <img src="hiasan2.png" alt="hiasan">
+    </div>
+    <div class="hiasan-kanannn">
+      <img src="hiasan2.png" alt="hiasan">
+    </div>
+
+    <h3 class="hh">Galeri & Ucapan</h3>
+
+    <div class="gallery scroll-animate">
+      <img src="baby.jpg" alt="Foto 1">
+      <img src="baby.jpg" alt="Foto 2">
+      <img src="baby.jpg" alt="Foto 3">
+      <img src="baby.jpg" alt="Foto 4">
+    </div>
+
+    <div class="alamat scroll-animate">
+      Klik tombol dibawah ini<br>
+      untuk kirim ucapan & do'a
+    </div>
+
+    <!-- tombol untuk buka RSVP -->
+    <div class="rsvp-container">
+      <button class="rsvp-btn scroll-animate" onclick="toggleRSVP()">RSVP & Ucapan</button>
+    </div>
+
+    <!-- form RSVP jadi popup -->
+<div class="rsvp-popup" id="rsvpPopup">
+  <div class="rsvp-box">
+    <form onsubmit="submitRSVP(event)">
+      <input type="text" id="rsvpName" placeholder="Nama" required>
+      <select id="rsvpStatus" required>
+        <option value="">Pilih Kehadiran</option>
+        <option value="Hadir">Hadir</option>
+        <option value="Tidak Hadir">Tidak Hadir</option>
+      </select>
+      <textarea id="rsvpMessage" rows="4" placeholder="Ucapan atau Do'a..."></textarea>
+      <button type="submit">Kirim</button>
+      <button type="button" onclick="toggleRSVP()">Tutup</button>
+    </form>
+
+    <!-- daftar RSVP muncul di dalam popup -->
+    <div class="rsvp-list" id="rsvpList"></div>
+  </div>
+</div>
+
+
+
+    <div class="hiasan-kiriiii">
+      <img src="hiasan2.png" alt="hiasan">
+    </div>
+    <div class="hiasan-kanannnn">
+      <img src="hiasan2.png" alt="hiasan">
+    </div>
+
+    <div class="thanks-section">
+      <p class="salam-text scroll-animate">
+        Merupakan suatu kebahagiaan dan kehormatan<br>
+        bagi kami, apabila Bapak/Ibu/Saudara/i,<br>
+        berkenan hadir dan memberikan do'a kepada<br>
+        Putri kami.
+      </p>
+
+      <div class="ortu scroll-animate" style="font-style: italic;">
+        Hormat Kami Yang Mengundang
+      </div>
+
+      <div class="ortu-name scroll-animate">
+        <h2>
+          Drs. Adrian Alveric, M.M.<br>
+          & Dra. Vieyna Eveline, M.Pd.
+        </h2>
+      </div>
+
+      <div class="hiasan-kiriiiii">
+        <img src="hiasan2.png" alt="hiasan">
+      </div>
+      <div class="hiasan-kanannnnn">
+        <img src="hiasan2.png" alt="hiasan">
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Countdown Timer
+    var countDownDate = new Date("Oct 20, 2025 10:00:00").getTime();
+    var x = setInterval(function() {
+      var now = new Date().getTime();
+      var distance = countDownDate - now;
+
+      var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById("days").innerHTML = days;
+      document.getElementById("hours").innerHTML = hours;
+      document.getElementById("minutes").innerHTML = minutes;
+      document.getElementById("seconds").innerHTML = seconds;
+
+      if (distance < 0) {
+        clearInterval(x);
+        document.querySelector(".countdown").innerHTML = "Acara Telah Dimulai!";
+      }
+    }, 1000);
+
+    function toggleRSVP() {
+  const popup = document.getElementById("rsvpPopup");
+  popup.style.display = (popup.style.display === "flex") ? "none" : "flex";
+}
+
+function submitRSVP(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("rsvpName").value;
+  const status = document.getElementById("rsvpStatus").value;
+  const message = document.getElementById("rsvpMessage").value;
+
+  const rsvpItem = document.createElement("div");
+  rsvpItem.classList.add("rsvp-item");
+  rsvpItem.innerHTML = `
+    <h4>${name}</h4>
+    <p><strong>Kehadiran:</strong> ${status}</p>
+    <p><strong>Ucapan:</strong> ${message ? message : "-"}</p>
+  `;
+
+  document.getElementById("rsvpList").appendChild(rsvpItem);
+
+  event.target.reset();
+}
+
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.2 }); // muncul saat 20% bagian keliatan
+
+    document.querySelectorAll('.scroll-animate').forEach((el) => {
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
